@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>João Rodrigues, editor de vídeos</title>
+<meta name="description" content="Portfólio de João Rodrigues, editor de vídeos focado em retenção. Cortes, legendas, motion e som para Reels, TikTok e YouTube.">
+<meta property="og:title" content="João Rodrigues, editor de vídeos">
+<meta property="og:description" content="Vídeos que prendem quem assiste do primeiro ao último segundo.">
+<meta name="theme-color" content="#1238c9">
+<link rel="icon" href="img/aranha.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="aranha" viewBox="0 0 120 130">
+    <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" class="patas">
+      <path d="M46 52 22 38 14 12"/><path d="M44 62 14 60 4 38"/><path d="M45 74 16 84 6 110"/><path d="M50 84 32 104 34 126"/>
+      <path d="M74 52 98 38 106 12"/><path d="M76 62 106 60 116 38"/><path d="M75 74 104 84 114 110"/><path d="M70 84 88 104 86 126"/>
+    </g>
+    <circle cx="60" cy="40" r="17" fill="currentColor"/>
+    <path style="fill:var(--miolo,#fff)" d="M57 43c-6 1-10-2-11-9 6 0 10 3 11 9ZM63 43c6 1 10-2 11-9-6 0-10 3-11 9Z"/>
+    <rect x="36" y="54" width="48" height="50" rx="17" fill="currentColor"/>
+    <path style="fill:var(--miolo,#fff)" d="M53 67v24l20-12Z"/>
+  </symbol>
+</svg>
+
+<a class="pular" href="#videos">Ir para os vídeos</a>
+<div class="descida" aria-hidden="true"><i></i><svg><use href="#aranha"/></svg></div>
+
+<header class="topo">
+  <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#aranha"/></svg>João Rodrigues</a>
+  <nav aria-label="Principal"><a href="#videos">Vídeos</a><a href="#edicao">Edição</a><a href="#contato">Contato</a></nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="lado"></div>
+  <canvas id="teia" aria-hidden="true"></canvas>
+  <div class="texto">
+    <h1><span>João</span><span>Rodrigues</span></h1>
+    <p class="frase">Edito vídeos que prendem quem assiste, do primeiro corte ao último segundo.</p>
+    <div class="acoes"><a class="bt cheio" data-contato="whatsapp" href="https://wa.me/5511984341491">Pedir orçamento</a><a class="bt" href="#videos">Ver os vídeos</a></div>
+  </div>
+  <div class="pendulo"><i></i><img src="img/joao.png" width="640" height="640" alt="Retrato de João Rodrigues"></div>
+</section>
+
+<section class="videos" id="videos">
+  <h2>Três vídeos, três ritmos</h2>
+  <p class="intro"><span class="mouse">Passe por cima para espiar. Clique para assistir com som.</span><span class="dedo">Arraste para o lado. Toque para assistir com som.</span></p>
+  <div class="quadros">
+    <article class="q q1">
+      <button class="tela" data-v="nutri" aria-label="Assistir: O que comer após o treino"><video src="videos/nutri.mp4" poster="img/nutri.jpg" muted loop playsinline preload="none"></video><span class="play"></span></button>
+      <h3>O que comer após o treino</h3><p>Dica de nutrição com os pratos surgindo na fala e um final animado que convida a seguir.</p>
+    </article>
+    <article class="q q2">
+      <button class="tela" data-v="identidade" aria-label="Assistir: Todo editor tem uma identidade"><video src="videos/identidade.mp4" poster="img/identidade.jpg" muted loop playsinline preload="none"></video><span class="play"></span></button>
+      <h3>Todo editor tem uma identidade</h3><p>Motion em vermelho e branco: digital, pincelada e uma galeria que fecha a história.</p>
+    </article>
+    <article class="q q3">
+      <button class="tela" data-v="australia" aria-label="Assistir: Estudar e trabalhar na Austrália"><video src="videos/australia.mp4" poster="img/australia.jpg" muted loop playsinline preload="none"></video><span class="play"></span></button>
+      <h3>Estudar e trabalhar na Austrália</h3><p>Legenda palavra por palavra, cenas de apoio no tempo exato e chamada para comentar.</p>
+    </article>
+  </div>
+</section>
+
+<section class="edicao" id="edicao">
+  <div class="cab"><h2>Por dentro da minha linha do tempo</h2><p>Quatro camadas trabalhando juntas para ninguém passar para o próximo vídeo.</p></div>
+  <div class="editor">
+    <div class="regua" aria-hidden="true"></div>
+    <div class="faixa"><div class="nome"><h3>Cortes</h3><p>Pausas e repetições saem. Fica só o que segura a atenção.</p></div><div class="clipes" aria-hidden="true"><b style="--a:0;--l:20"></b><b style="--a:21;--l:14"></b><b style="--a:36;--l:27"></b><b style="--a:64;--l:12"></b><b style="--a:77;--l:23"></b></div></div>
+    <div class="faixa"><div class="nome"><h3>Legendas</h3><p>Texto no ritmo da fala, com destaque na palavra que importa.</p></div><div class="clipes branco" aria-hidden="true"><b style="--a:2;--l:9"></b><b style="--a:12;--l:13"></b><b style="--a:27;--l:8"></b><b style="--a:38;--l:18"></b><b style="--a:58;--l:10"></b><b style="--a:70;--l:22"></b></div></div>
+    <div class="faixa"><div class="nome"><h3>Motion</h3><p>Imagens e animações que mostram o que está sendo dito.</p></div><div class="clipes azul" aria-hidden="true"><b style="--a:14;--l:20"></b><b style="--a:44;--l:16"></b><b style="--a:80;--l:20"></b></div></div>
+    <div class="faixa"><div class="nome"><h3>Som</h3><p>Voz limpa e efeitos discretos em cada entrada.</p></div><div class="clipes onda" aria-hidden="true"><b style="--a:0;--l:48"></b><b style="--a:49;--l:51"></b></div></div>
+    <div class="agulha" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <canvas id="cidade" aria-hidden="true"></canvas>
+  <div class="miolo">
+    <h2>Seu próximo vídeo começa com uma mensagem</h2>
+    <p>Mande o material bruto ou só a ideia. Você economiza tempo e o seu conteúdo ganha valor.</p>
+    <div class="acoes"><a class="bt cheio" data-contato="whatsapp" href="https://wa.me/5511984341491">Chamar no WhatsApp</a><a class="bt" data-contato="instagram" href="https://www.instagram.com/joaorodrigueseditor/">@joaorodrigueseditor</a></div>
+  </div>
+</section>
+</main>
+<footer><p>João Rodrigues, editor de vídeos. (11) 98434-1491</p><p>Arte original inspirada em quadrinhos de heróis. Sem vínculo com a Marvel ou a Sony.</p></footer>
+
+<dialog id="cinema" aria-label="Vídeo"><button class="fechar" aria-label="Fechar vídeo">Fechar</button><video controls playsinline></video></dialog>
+<script src="site.js" defer></script>
+<script src="plugin-contato.js" data-whatsapp="5511984341491" data-instagram="joaorodrigueseditor" data-nome="João" defer></script>
+</body>
+</html>
