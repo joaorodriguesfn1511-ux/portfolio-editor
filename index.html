@@ -3,94 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>João Rodrigues, editor de vídeos</title>
-<meta name="description" content="Portfólio de João Rodrigues, editor de vídeos focado em retenção. Cortes, legendas, motion e som para Reels, TikTok e YouTube.">
-<meta property="og:title" content="João Rodrigues, editor de vídeos">
-<meta property="og:description" content="Vídeos que prendem quem assiste do primeiro ao último segundo.">
-<meta name="theme-color" content="#1238c9">
-<link rel="icon" href="img/aranha.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css">
+<title>João Rodrigues | Editor de Vídeos de Retenção</title>
+<meta name="description" content="Portfólio de João Rodrigues, editor de vídeos especialista em retenção. Edição de Reels, TikTok, YouTube Shorts, motion design e vídeos publicitários.">
+<meta name="author" content="João Rodrigues">
+<meta name="theme-color" content="#0a1a4f">
+<link rel="canonical" href="https://joaorodriguesfn1511-ux.github.io/portfolio-editor/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="João Rodrigues Editor">
+<meta property="og:title" content="João Rodrigues | Editor de Vídeos">
+<meta property="og:description" content="Transformando vídeos em experiências que prendem a atenção.">
+<meta property="og:url" content="https://joaorodriguesfn1511-ux.github.io/portfolio-editor/">
+<meta property="og:image" content="https://joaorodriguesfn1511-ux.github.io/portfolio-editor/assets/images/compartilhar.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="João Rodrigues, editor de vídeos">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/icone-180.png">
+<link rel="preload" href="assets/fonts/barlowcondensed-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"João Rodrigues","jobTitle":"Editor de vídeos","url":"https://joaorodriguesfn1511-ux.github.io/portfolio-editor/","image":"https://joaorodriguesfn1511-ux.github.io/portfolio-editor/assets/images/compartilhar.jpg","sameAs":["https://www.instagram.com/joaorodrigueseditor/"]}</script>
+<script src="data/config.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/videos.js" defer></script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="aranha" viewBox="0 0 120 130">
-    <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" class="patas">
-      <path d="M46 52 22 38 14 12"/><path d="M44 62 14 60 4 38"/><path d="M45 74 16 84 6 110"/><path d="M50 84 32 104 34 126"/>
-      <path d="M74 52 98 38 106 12"/><path d="M76 62 106 60 116 38"/><path d="M75 74 104 84 114 110"/><path d="M70 84 88 104 86 126"/>
-    </g>
-    <circle cx="60" cy="40" r="17" fill="currentColor"/>
-    <path style="fill:var(--miolo,#fff)" d="M57 43c-6 1-10-2-11-9 6 0 10 3 11 9ZM63 43c6 1 10-2 11-9-6 0-10 3-11 9Z"/>
-    <rect x="36" y="54" width="48" height="50" rx="17" fill="currentColor"/>
-    <path style="fill:var(--miolo,#fff)" d="M53 67v24l20-12Z"/>
-  </symbol>
-</svg>
-
-<a class="pular" href="#videos">Ir para os vídeos</a>
-<div class="descida" aria-hidden="true"><i></i><svg><use href="#aranha"/></svg></div>
+<svg width="0" height="0" class="fora" aria-hidden="true"><symbol id="aranha" viewBox="0 0 120 130"><path fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M46 52 22 38 14 12M44 62 14 60 4 38M45 74 16 84 6 110M50 84 32 104 34 126M74 52 98 38 106 12M76 62 106 60 116 38M75 74 104 84 114 110M70 84 88 104 86 126"/><circle cx="60" cy="40" r="17" fill="currentColor"/><path style="fill:var(--miolo,#fff)" d="M57 43c-6 1-10-2-11-9 6 0 10 3 11 9ZM63 43c6 1 10-2 11-9-6 0-10 3-11 9Z"/><rect x="36" y="54" width="48" height="50" rx="17" fill="currentColor"/><path style="fill:var(--miolo,#fff)" d="M53 67v24l20-12Z"/></symbol></svg>
+<a class="pular" href="#portfolio">Ir para os vídeos</a>
+<div class="progresso" aria-hidden="true"></div>
 
 <header class="topo">
-  <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#aranha"/></svg>João Rodrigues</a>
-  <nav aria-label="Principal"><a href="#videos">Vídeos</a><a href="#edicao">Edição</a><a href="#contato">Contato</a></nav>
+  <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#aranha"/></svg><span>João Rodrigues</span></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Principal"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#habilidades">Habilidades</a><a href="#contato">Contato</a></nav>
 </header>
 
 <main>
+<!-- ================= HOME ================= -->
 <section class="hero" id="inicio">
-  <div class="lado"></div>
+  <div class="fatia" aria-hidden="true"></div>
   <canvas id="teia" aria-hidden="true"></canvas>
   <div class="texto">
     <h1><span>João</span><span>Rodrigues</span></h1>
-    <p class="frase">Edito vídeos que prendem quem assiste, do primeiro corte ao último segundo.</p>
-    <div class="acoes"><a class="bt cheio" data-contato="whatsapp" href="https://wa.me/5511984341491">Pedir orçamento</a><a class="bt" href="#videos">Ver os vídeos</a></div>
+    <p class="prof">Editor de Vídeos</p>
+    <p class="destaque">Transformando vídeos em experiências que prendem a atenção.</p>
+    <p class="curta">Edito vídeos curtos para Instagram, TikTok e YouTube Shorts, do gancho ao último segundo.</p>
+    <div class="acoes"><a class="bt cheio" href="#portfolio">Ver meu portfólio</a><a class="bt" href="#contato">Entrar em contato</a></div>
   </div>
-  <div class="pendulo"><i></i><img src="img/joao.png" width="640" height="640" alt="Retrato de João Rodrigues"></div>
-</section>
-
-<section class="videos" id="videos">
-  <h2>Três vídeos, três ritmos</h2>
-  <p class="intro"><span class="mouse">Passe por cima para espiar. Clique para assistir com som.</span><span class="dedo">Arraste para o lado. Toque para assistir com som.</span></p>
-  <div class="quadros">
-    <article class="q q1">
-      <button class="tela" data-v="nutri" aria-label="Assistir: O que comer após o treino"><video src="videos/nutri.mp4" poster="img/nutri.jpg" muted loop playsinline preload="none"></video><span class="play"></span></button>
-      <h3>O que comer após o treino</h3><p>Dica de nutrição com os pratos surgindo na fala e um final animado que convida a seguir.</p>
-    </article>
-    <article class="q q2">
-      <button class="tela" data-v="identidade" aria-label="Assistir: Todo editor tem uma identidade"><video src="videos/identidade.mp4" poster="img/identidade.jpg" muted loop playsinline preload="none"></video><span class="play"></span></button>
-      <h3>Todo editor tem uma identidade</h3><p>Motion em vermelho e branco: digital, pincelada e uma galeria que fecha a história.</p>
-    </article>
-    <article class="q q3">
-      <button class="tela" data-v="australia" aria-label="Assistir: Estudar e trabalhar na Austrália"><video src="videos/australia.mp4" poster="img/australia.jpg" muted loop playsinline preload="none"></video><span class="play"></span></button>
-      <h3>Estudar e trabalhar na Austrália</h3><p>Legenda palavra por palavra, cenas de apoio no tempo exato e chamada para comentar.</p>
-    </article>
+  <div class="ilha" aria-hidden="true">
+    <i class="fio1"></i><i class="fio2"></i>
+    <div class="tela-ilha"><video src="videos/previa.mp4" poster="assets/images/previa.webp" muted loop playsinline preload="metadata"></video></div>
+    <div class="trilhas"><p><b style="--a:0;--l:33"></b><b style="--a:34;--l:32"></b><b style="--a:67;--l:33"></b></p><p class="t2"><b style="--a:4;--l:13"></b><b style="--a:19;--l:11"></b><b style="--a:37;--l:22"></b><b style="--a:70;--l:18"></b></p><p class="t3"><b style="--a:0;--l:100"></b></p><u></u></div>
   </div>
 </section>
 
-<section class="edicao" id="edicao">
-  <div class="cab"><h2>Por dentro da minha linha do tempo</h2><p>Quatro camadas trabalhando juntas para ninguém passar para o próximo vídeo.</p></div>
-  <div class="editor">
-    <div class="regua" aria-hidden="true"></div>
-    <div class="faixa"><div class="nome"><h3>Cortes</h3><p>Pausas e repetições saem. Fica só o que segura a atenção.</p></div><div class="clipes" aria-hidden="true"><b style="--a:0;--l:20"></b><b style="--a:21;--l:14"></b><b style="--a:36;--l:27"></b><b style="--a:64;--l:12"></b><b style="--a:77;--l:23"></b></div></div>
-    <div class="faixa"><div class="nome"><h3>Legendas</h3><p>Texto no ritmo da fala, com destaque na palavra que importa.</p></div><div class="clipes branco" aria-hidden="true"><b style="--a:2;--l:9"></b><b style="--a:12;--l:13"></b><b style="--a:27;--l:8"></b><b style="--a:38;--l:18"></b><b style="--a:58;--l:10"></b><b style="--a:70;--l:22"></b></div></div>
-    <div class="faixa"><div class="nome"><h3>Motion</h3><p>Imagens e animações que mostram o que está sendo dito.</p></div><div class="clipes azul" aria-hidden="true"><b style="--a:14;--l:20"></b><b style="--a:44;--l:16"></b><b style="--a:80;--l:20"></b></div></div>
-    <div class="faixa"><div class="nome"><h3>Som</h3><p>Voz limpa e efeitos discretos em cada entrada.</p></div><div class="clipes onda" aria-hidden="true"><b style="--a:0;--l:48"></b><b style="--a:49;--l:51"></b></div></div>
-    <div class="agulha" aria-hidden="true"></div>
+<!-- ================= SOBRE ================= -->
+<section class="sobre" id="sobre">
+  <!-- Para trocar a foto, substitua o arquivo assets/images/joao.webp -->
+  <figure class="foto sobe"><i></i><img src="assets/images/joao.webp" width="640" height="640" loading="lazy" alt="Retrato de João Rodrigues"></figure>
+  <div class="fala sobe">
+    <h2>Quem sou eu</h2>
+    <p class="abre">Meu nome é João Rodrigues, sou editor de vídeos e especialista em vídeos de retenção.</p>
+    <p>Meu objetivo é transformar conteúdos comuns em vídeos dinâmicos, envolventes e capazes de prender a atenção do público. Trabalho com edição de vídeos curtos para plataformas como Instagram, TikTok e YouTube Shorts.</p>
+  </div>
+  <div class="tira sobe">
+    <!-- Edite aqui a sua trajetória, especialidade e objetivos -->
+    <article><h3>Minha trajetória</h3><p>Escolhi os vídeos curtos como o meu campo de trabalho. É editando Reels, TikToks e Shorts que apuro meu olhar para o ritmo.</p></article>
+    <article><h3>Minha especialidade</h3><p>Retenção. Uno criatividade, estratégia e técnicas de edição para deixar cada vídeo mais interessante e impactante.</p></article>
+    <article><h3>Meus objetivos</h3><p>Crescer junto com criadores e marcas, entregando vídeos que as pessoas assistem até o fim.</p></article>
   </div>
 </section>
 
+<!-- ================= SERVIÇOS ================= -->
+<section class="servicos" id="servicos">
+  <div class="cab sobe"><h2>O que eu edito para você</h2><p>Contrate um vídeo completo ou só a parte que falta no seu.</p></div>
+  <ul class="pagina">
+    <li class="p-a sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#reels"/></svg><div><h3>Edição de Reels</h3><p>Vídeos verticais no ritmo do Instagram, prontos para postar.</p></div></li>
+    <li class="p-b sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#tiktok"/></svg><div><h3>Edição de TikTok</h3><p>Linguagem rápida e nativa, com cara de TikTok.</p></div></li>
+    <li class="p-c sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#shorts"/></svg><div><h3>Edição de YouTube Shorts</h3><p>Uma ideia forte por vídeo, direto ao ponto.</p></div></li>
+    <li class="p-d sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#retencao"/></svg><div><h3>Vídeos de retenção</h3><p>Cada segundo dá um motivo para continuar assistindo.</p></div></li>
+    <li class="p-e sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#cortes"/></svg><div><h3>Cortes estratégicos</h3><p>Saem as pausas e as repetições. Fica o que importa.</p></div></li>
+    <li class="p-f sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#gancho"/></svg><div><h3>Ganchos</h3><p>Os primeiros segundos pensados para parar o dedo na tela.</p></div></li>
+    <li class="p-g sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#legendas"/></svg><div><h3>Legendas dinâmicas</h3><p>Texto no tempo da fala, com destaque na palavra-chave.</p></div></li>
+    <li class="p-h sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#motion"/></svg><div><h3>Animações e motion design</h3><p>Telas, formas e textos em movimento que explicam a ideia.</p></div></li>
+    <li class="p-i sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#transicoes"/></svg><div><h3>Transições</h3><p>Passagens fluidas entre uma cena e outra.</p></div></li>
+    <li class="p-j sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#efeitos"/></svg><div><h3>Efeitos visuais</h3><p>Detalhes que valorizam a cena sem roubar a atenção.</p></div></li>
+    <li class="p-k sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#broll"/></svg><div><h3>Inserção de B-roll</h3><p>Imagens de apoio no momento exato da fala.</p></div></li>
+    <li class="p-l sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#trilha"/></svg><div><h3>Trilhas sonoras</h3><p>Música, voz e efeitos equilibrados.</p></div></li>
+    <li class="p-m sobe"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#publicidade"/></svg><div><h3>Vídeos comerciais e publicitários</h3><p>Sua marca apresentada com clareza e chamada para ação.</p></div></li>
+  </ul>
+</section>
+
+<!-- ================= PORTFÓLIO (os projetos vêm de data/videos.json) ================= -->
+<section class="portfolio" id="portfolio">
+  <div class="cab sobe"><h2>Meus vídeos</h2><p>Escolha uma categoria e clique em um projeto para assistir com som.</p></div>
+  <div class="filtros" role="group" aria-label="Filtrar por categoria"></div>
+  <p class="aviso" role="status" aria-live="polite"></p>
+  <div class="galeria" aria-busy="true"><span class="osso"></span><span class="osso"></span><span class="osso"></span></div>
+  <noscript><p>Ative o JavaScript para ver os vídeos ou visite <a href="https://www.instagram.com/joaorodrigueseditor/">meu Instagram</a>.</p></noscript>
+</section>
+
+<!-- ================= HABILIDADES ================= -->
+<section class="habilidades" id="habilidades">
+  <div class="cab sobe"><h2>Tudo ligado na mesma teia</h2><p>Técnica, criatividade e parceria trabalhando juntas em cada projeto.</p></div>
+  <div class="rede">
+    <svg class="mapa" viewBox="0 0 400 400" aria-hidden="true"><path class="fios" d="M200 200L200 35M200 200L276.7 53.9M200 200L335.8 106.3M200 200L363.8 180.1M200 200L354.3 258.5M200 200L309.4 323.5M200 200L239.5 360.2M200 200L160.5 360.2M200 200L90.6 323.5M200 200L45.7 258.5M200 200L36.2 180.1M200 200L64.2 106.3M200 200L123.3 53.9M200.0 155.4Q209.6 160.9 220.7 160.6Q226.7 169.9 236.7 174.7Q237.6 185.7 244.2 194.6Q239.9 204.8 241.7 215.8Q233.1 222.9 229.5 233.3Q218.7 235.6 210.7 243.3Q200.0 240.2 189.3 243.3Q181.3 235.6 170.5 233.3Q166.9 222.9 158.3 215.8Q160.1 204.8 155.8 194.6Q162.4 185.7 163.3 174.7Q173.3 169.9 179.3 160.6Q190.4 160.9 200.0 155.4M200.0 114.2Q218.5 124.8 239.9 124.0Q251.4 142.0 270.6 151.3Q272.4 172.5 285.2 189.7Q276.9 209.3 280.2 230.4Q263.8 244.0 256.9 264.2Q236.0 268.6 220.5 283.3Q200.0 277.5 179.5 283.3Q164.0 268.6 143.1 264.2Q136.2 244.0 119.8 230.4Q123.1 209.3 114.8 189.7Q127.6 172.5 129.4 151.3Q148.6 142.0 160.1 124.0Q181.5 124.8 200.0 114.2M200.0 73.0Q227.5 88.6 259.1 87.5Q276.1 114.1 304.6 127.9Q307.3 159.3 326.1 184.7Q313.9 213.8 318.8 245.0Q294.4 265.2 284.2 295.1Q253.3 301.6 230.4 323.4Q200.0 314.7 169.6 323.4Q146.7 301.6 115.8 295.1Q105.6 265.2 81.2 245.0Q86.1 213.8 73.9 184.7Q92.7 159.3 95.4 127.9Q123.9 114.1 140.9 87.5Q172.5 88.6 200.0 73.0M200.0 35.0Q235.7 55.3 276.7 53.9Q298.8 88.5 335.8 106.3Q339.3 147.2 363.8 180.1Q347.9 217.9 354.3 258.5Q322.6 284.6 309.4 323.5Q269.2 331.9 239.5 360.2Q200.0 349.0 160.5 360.2Q130.8 331.9 90.6 323.5Q77.4 284.6 45.7 258.5Q52.1 217.9 36.2 180.1Q60.7 147.2 64.2 106.3Q101.2 88.5 123.3 53.9Q164.3 55.3 200.0 35.0"/><path class="raio" data-h="0" pathLength="1" d="M200 200L200 35"/><path class="raio" data-h="1" pathLength="1" d="M200 200L276.7 53.9"/><path class="raio" data-h="2" pathLength="1" d="M200 200L335.8 106.3"/><path class="raio" data-h="3" pathLength="1" d="M200 200L363.8 180.1"/><path class="raio" data-h="4" pathLength="1" d="M200 200L354.3 258.5"/><path class="raio" data-h="5" pathLength="1" d="M200 200L309.4 323.5"/><path class="raio" data-h="6" pathLength="1" d="M200 200L239.5 360.2"/><path class="raio" data-h="7" pathLength="1" d="M200 200L160.5 360.2"/><path class="raio" data-h="8" pathLength="1" d="M200 200L90.6 323.5"/><path class="raio" data-h="9" pathLength="1" d="M200 200L45.7 258.5"/><path class="raio" data-h="10" pathLength="1" d="M200 200L36.2 180.1"/><path class="raio" data-h="11" pathLength="1" d="M200 200L64.2 106.3"/><path class="raio" data-h="12" pathLength="1" d="M200 200L123.3 53.9"/><circle class="meio" cx="200" cy="200" r="38"/><use href="#aranha" x="174" y="171" width="52" height="58"/><g class="no" data-h="0"><circle cx="200" cy="35" r="24"/><use class="ic" href="assets/icons/icones.svg#retencao" x="188.0" y="23.0" width="24" height="24"/></g><g class="no" data-h="1"><circle cx="276.7" cy="53.9" r="24"/><use class="ic" href="assets/icons/icones.svg#dinamica" x="264.7" y="41.9" width="24" height="24"/></g><g class="no" data-h="2"><circle cx="335.8" cy="106.3" r="24"/><use class="ic" href="assets/icons/icones.svg#criatividade" x="323.8" y="94.3" width="24" height="24"/></g><g class="no" data-h="3"><circle cx="363.8" cy="180.1" r="24"/><use class="ic" href="assets/icons/icones.svg#historia" x="351.8" y="168.1" width="24" height="24"/></g><g class="no" data-h="4"><circle cx="354.3" cy="258.5" r="24"/><use class="ic" href="assets/icons/icones.svg#ritmo" x="342.3" y="246.5" width="24" height="24"/></g><g class="no" data-h="5"><circle cx="309.4" cy="323.5" r="24"/><use class="ic" href="assets/icons/icones.svg#legendas" x="297.4" y="311.5" width="24" height="24"/></g><g class="no" data-h="6"><circle cx="239.5" cy="360.2" r="24"/><use class="ic" href="assets/icons/icones.svg#linha" x="227.5" y="348.2" width="24" height="24"/></g><g class="no" data-h="7"><circle cx="160.5" cy="360.2" r="24"/><use class="ic" href="assets/icons/icones.svg#motion" x="148.5" y="348.2" width="24" height="24"/></g><g class="no" data-h="8"><circle cx="90.6" cy="323.5" r="24"/><use class="ic" href="assets/icons/icones.svg#pasta" x="78.6" y="311.5" width="24" height="24"/></g><g class="no" data-h="9"><circle cx="45.7" cy="258.5" r="24"/><use class="ic" href="assets/icons/icones.svg#conversa" x="33.7" y="246.5" width="24" height="24"/></g><g class="no" data-h="10"><circle cx="36.2" cy="180.1" r="24"/><use class="ic" href="assets/icons/icones.svg#prazo" x="24.2" y="168.1" width="24" height="24"/></g><g class="no" data-h="11"><circle cx="64.2" cy="106.3" r="24"/><use class="ic" href="assets/icons/icones.svg#equipe" x="52.2" y="94.3" width="24" height="24"/></g><g class="no" data-h="12"><circle cx="123.3" cy="53.9" r="24"/><use class="ic" href="assets/icons/icones.svg#alvo" x="111.3" y="41.9" width="24" height="24"/></g></svg>
+    <ul><li data-h="0"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#retencao"/></svg>Especialista em vídeos de retenção</li><li data-h="1"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#dinamica"/></svg>Edição dinâmica</li><li data-h="2"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#criatividade"/></svg>Criatividade</li><li data-h="3"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#historia"/></svg>Storytelling</li><li data-h="4"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#ritmo"/></svg>Ritmo e narrativa</li><li data-h="5"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#legendas"/></svg>Legendas e animações</li><li data-h="6"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#linha"/></svg>CapCut</li><li data-h="7"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#motion"/></svg>Motion design</li><li data-h="8"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#pasta"/></svg>Organização</li><li data-h="9"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#conversa"/></svg>Comunicação</li><li data-h="10"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#prazo"/></svg>Compromisso com prazos</li><li data-h="11"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#equipe"/></svg>Trabalho em equipe</li><li data-h="12"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#alvo"/></svg>Entender o que o cliente precisa</li></ul>
+  </div>
+</section>
+
+<!-- ================= CONTATO ================= -->
 <section class="contato" id="contato">
   <canvas id="cidade" aria-hidden="true"></canvas>
-  <div class="miolo">
-    <h2>Seu próximo vídeo começa com uma mensagem</h2>
-    <p>Mande o material bruto ou só a ideia. Você economiza tempo e o seu conteúdo ganha valor.</p>
-    <div class="acoes"><a class="bt cheio" data-contato="whatsapp" href="https://wa.me/5511984341491">Chamar no WhatsApp</a><a class="bt" data-contato="instagram" href="https://www.instagram.com/joaorodrigueseditor/">@joaorodrigueseditor</a></div>
+  <div class="miolo sobe">
+    <h2>Vamos editar o seu próximo vídeo?</h2>
+    <p>Mande o material ou só a ideia. A conversa começa com a mensagem já escrita, é só enviar.</p>
+    <div class="acoes"><a class="bt cheio" data-link="whatsapp" href="https://wa.me/5511984341491?text=Ol%C3%A1%2C%20Jo%C3%A3o!%20Vi%20seu%20portf%C3%B3lio%2C%20gostei%20muito%20e%20queria%20ver%20mais%20dos%20seus%20servi%C3%A7os."><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#whatsapp"/></svg>Chamar no WhatsApp</a><a class="bt" data-link="instagram" href="https://www.instagram.com/joaorodrigueseditor/"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#instagram"/></svg>Abrir meu Instagram</a></div>
   </div>
 </section>
 </main>
-<footer><p>João Rodrigues, editor de vídeos. (11) 98434-1491</p><p>Arte original inspirada em quadrinhos de heróis. Sem vínculo com a Marvel ou a Sony.</p></footer>
 
-<dialog id="cinema" aria-label="Vídeo"><button class="fechar" aria-label="Fechar vídeo">Fechar</button><video controls playsinline></video></dialog>
-<script src="site.js" defer></script>
-<script src="plugin-contato.js" data-whatsapp="5511984341491" data-instagram="joaorodrigueseditor" data-nome="João" defer></script>
+<footer>
+  <div><p class="nome">João Rodrigues Editor</p><p>Criatividade que conecta. Edição que prende.</p></div>
+  <nav aria-label="Rodapé"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#habilidades">Habilidades</a><a href="#contato">Contato</a></nav>
+  <p class="redes"><a data-link="instagram" href="https://www.instagram.com/joaorodrigueseditor/"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#instagram"/></svg>Instagram</a><a data-link="whatsapp" href="https://wa.me/5511984341491?text=Ol%C3%A1%2C%20Jo%C3%A3o!%20Vi%20seu%20portf%C3%B3lio%2C%20gostei%20muito%20e%20queria%20ver%20mais%20dos%20seus%20servi%C3%A7os."><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#whatsapp"/></svg>WhatsApp</a></p>
+  <p class="legal">© <span id="ano">2026</span> João Rodrigues Editor. Todos os direitos reservados. Arte original inspirada em quadrinhos, sem vínculo com a Marvel ou a Sony.</p>
+</footer>
+
+<a class="flutua" data-link="whatsapp" href="https://wa.me/5511984341491?text=Ol%C3%A1%2C%20Jo%C3%A3o!%20Vi%20seu%20portf%C3%B3lio%2C%20gostei%20muito%20e%20queria%20ver%20mais%20dos%20seus%20servi%C3%A7os." aria-label="Conversar no WhatsApp"><svg class="ic" aria-hidden="true"><use href="assets/icons/icones.svg#whatsapp"/></svg><span>WhatsApp</span></a>
+
+<dialog id="cinema" aria-labelledby="c-tit"><button class="fechar" type="button">Fechar</button><div class="palco"></div><h3 id="c-tit"></h3><p id="c-desc"></p></dialog>
 </body>
 </html>
