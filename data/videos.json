@@ -1,0 +1,61 @@
+[
+  {
+    "titulo": "Estudar e trabalhar na Austrália",
+    "descricao": "Legenda palavra por palavra, cenas de apoio no tempo da fala e chamada para comentar no final.",
+    "categorias": [
+      "Reels",
+      "Vídeos de retenção"
+    ],
+    "data": "2026-12-22",
+    "formato": "vertical",
+    "miniatura": "assets/thumbnails/australia.jpg",
+    "video": "videos/australia.mp4"
+  },
+  {
+    "titulo": "Todo editor tem uma identidade",
+    "descricao": "Motion em vermelho e branco, com digital, pincelada e uma galeria que fecha a história.",
+    "categorias": [
+      "Motion Design",
+      "Reels"
+    ],
+    "data": "2026-12-20",
+    "formato": "vertical",
+    "miniatura": "assets/thumbnails/identidade.jpg",
+    "video": "videos/identidade.mp4"
+  },
+  {
+    "titulo": "O que comer após o treino",
+    "descricao": "Dica de nutrição com os pratos surgindo na fala e final animado que convida a seguir.",
+    "categorias": [
+      "Reels",
+      "Vídeos de retenção"
+    ],
+    "data": "2026-12-20",
+    "formato": "vertical",
+    "miniatura": "assets/thumbnails/nutri.jpg",
+    "video": "videos/nutri.mp4"
+  },
+  {
+    "titulo": "Motion design para o seu negócio",
+    "descricao": "Anúncio todo animado: gráficos, formas e textos em movimento até o botão final.",
+    "categorias": [
+      "Motion Design",
+      "Publicidade"
+    ],
+    "data": "2026-12-18",
+    "formato": "vertical",
+    "miniatura": "assets/thumbnails/motion-2.jpg",
+    "video": "videos/motion-2.mp4"
+  },
+  {
+    "titulo": "Uma cena, várias emoções",
+    "descricao": "Motion que explica como a trilha sonora e a edição mudam o que a gente sente.",
+    "categorias": [
+      "Motion Design"
+    ],
+    "data": "2026-12-18",
+    "formato": "vertical",
+    "miniatura": "assets/thumbnails/motion-1.jpg",
+    "video": "videos/motion-1.mp4"
+  }
+]
